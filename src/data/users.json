@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "lastUserId": 9
+  },
+  "objects": [
+    {
+      "id": 5,
+      "name": "John",
+      "email": "john@mail.com",
+      "password": "2222",
+      "role": "user",
+      "warns": 0,
+      "mute_duration": 120
+    },
+    {
+      "id": 6,
+      "name": "Alice",
+      "email": "alice@mail.com",
+      "password": "1111",
+      "role": "user",
+      "warns": 0,
+      "mute_duration": 0
+    },
+    {
+      "id": 8,
+      "name": "ADMIN",
+      "email": "ADMIN@mail.com",
+      "password": "1111",
+      "role": "admin",
+      "warns": 0,
+      "mute_duration": 0
+    },
+    {
+      "id": 9,
+      "name": "aaa",
+      "email": "aaa@mail.com",
+      "password": "1111",
+      "role": "user",
+      "warns": 1,
+      "mute_duration": 0
+    }
+  ]
+}

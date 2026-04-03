@@ -1,0 +1,12 @@
+{
+  "name": "patternslb2",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "./src/core/main.js",
+  "scripts": {
+    "dev": "node ./src/core/main.js"
+  }
+}
